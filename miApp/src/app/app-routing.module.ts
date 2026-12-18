@@ -11,6 +11,10 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'barros',
+    loadChildren: () => import('./barros/barros.module').then( m => m.BarrosPageModule)
+  },
 ];
 
 @NgModule({
